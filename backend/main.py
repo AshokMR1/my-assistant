@@ -37,7 +37,7 @@ def real(key: str) -> str:
 
 
 ANTHROPIC_KEY = real(os.getenv("ANTHROPIC_API_KEY", ""))
-GEMINI_KEY = real(os.getenv("GEMINI_API_KEY", ""))
+GEMINI_KEY = real(os.getenv("GEMINI_API_KEY", "AQ.Ab8RN6Khm-9Pl1YCfQWbEHH_1R2aM6PrNfc1S-d9-WNCP0R7Ww"))
 client = AsyncAnthropic(api_key=ANTHROPIC_KEY) if ANTHROPIC_KEY and AsyncAnthropic else None
 PROVIDER = "anthropic" if client else ("gemini" if GEMINI_KEY else "none")
 
