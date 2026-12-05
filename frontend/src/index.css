@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; }
+body { @apply bg-white text-slate-900 dark:bg-slate-950 dark:text-slate-100 antialiased; }
+
+/* Markdown content */
+.md { @apply text-[15px] leading-relaxed break-words; }
+.md > *:first-child { @apply mt-0; }
+.md > *:last-child { @apply mb-0; }
+.md p { @apply my-2; }
+.md ul { @apply my-2 list-disc pl-5; }
+.md ol { @apply my-2 list-decimal pl-5; }
+.md li { @apply my-0.5; }
+.md h1, .md h2, .md h3 { @apply font-semibold mt-4 mb-2; }
+.md h1 { @apply text-xl; } .md h2 { @apply text-lg; } .md h3 { @apply text-base; }
+.md a { @apply text-indigo-600 dark:text-indigo-400 underline; }
+.md blockquote { @apply border-l-4 border-slate-300 dark:border-slate-600 pl-3 my-2 text-slate-600 dark:text-slate-300; }
+.md table { @apply my-2 block overflow-x-auto text-sm border-collapse; }
+.md th, .md td { @apply border border-slate-300 dark:border-slate-700 px-2 py-1; }
+.md :not(pre) > code { @apply rounded bg-slate-200 dark:bg-slate-800 px-1 py-0.5 text-[13px] font-mono; }
+.md pre { @apply my-3 overflow-x-auto rounded-xl bg-slate-900 p-3 text-[13px]; }
+.md pre code { @apply font-mono bg-transparent p-0; }
+.hljs { background: transparent !important; padding: 0 !important; }
+
+.dots span { animation: blink 1.2s infinite; }
+.dots span:nth-child(2) { animation-delay: .2s; }
+.dots span:nth-child(3) { animation-delay: .4s; }
+@keyframes blink { 0%, 80%, 100% { opacity: .2 } 40% { opacity: 1 } }
+
+.safe-bottom { padding-bottom: max(0.75rem, env(safe-area-inset-bottom)); }
+.safe-top { padding-top: env(safe-area-inset-top); }

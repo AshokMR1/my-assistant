@@ -1,0 +1,6 @@
+{
+  "appId": "com.example.myassistant",
+  "appName": "My Assistant",
+  "webDir": "dist",
+  "server": { "androidScheme": "http", "cleartext": true }
+}
